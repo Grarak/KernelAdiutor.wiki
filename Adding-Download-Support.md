@@ -1,4 +1,7 @@
 ## 1. Support for device
+
+The database of the downloads are writing in JSON format. So if you don't have any experience with this kind of format, I would recommend you to use an editor like [jsoneditoronline](https://www.jsoneditoronline.org/).
+
 You have to make sure if your device has already download support by Kernel Adiutor. You can easily check this by opening the app and look for the Downloads Tab.
 <br><br>.<img alt="PayPal" width="282" height="500" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/download_tabs.png" />
 
@@ -38,4 +41,5 @@ and add support for your device.
 
 ## 2. Support for kernel
 
-Open the [download folder](https://github.com/Grarak/KernelAdiutor/tree/master/download) of Kernel Adiutor and edit the database which belongs to your device. If you are not sure which file you have to edit, then jump back to [1. Support for device]()
+Open the [download folder](https://github.com/Grarak/KernelAdiutor/tree/master/download) of Kernel Adiutor and edit the database which belongs to your device. If you are not sure which file you have to edit, then jump back to [1. Support for device](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#1-support-for-device) and read all steps.
+
