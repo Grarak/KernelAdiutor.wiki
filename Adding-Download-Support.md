@@ -43,3 +43,4 @@ and add support for your device.
 
 Open the [download folder](https://github.com/Grarak/KernelAdiutor/tree/master/download) of Kernel Adiutor and edit the database which belongs to your device. If you are not sure which file you have to edit, then jump back to [1. Support for device](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#1-support-for-device) and read all steps.
 
+WIP...MORE TO COME
