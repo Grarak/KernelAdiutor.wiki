@@ -43,4 +43,15 @@ and add support for your device.
 
 Open the [download folder](https://github.com/Grarak/KernelAdiutor/tree/master/download) of Kernel Adiutor and edit the database which belongs to your device. If you are not sure which file you have to edit, then jump back to [1. Support for device](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#1-support-for-device) and read all steps.
 
-WIP...MORE TO COME
+If you found the file belonging to your device, then it will look like this.
+
+```javascript
+[
+  "https://raw.githubusercontent.com/Grarak/grarak.github.io/master/grakernel/desire816.json",
+  "..",
+  ".."
+]
+```
+
+This is a collection of JSON files which contain kernel informations. When adding your kernel, your JSON link must be a blank site without any HTML elements. If you can't host a website, then simply use Github like me, but if you are going to use Github then you have to use the "raw" view of the file.
+![raw view](https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/raw.png)
