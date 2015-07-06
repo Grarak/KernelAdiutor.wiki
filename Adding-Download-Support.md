@@ -87,9 +87,9 @@ You have to create a JSON file which contains all informations about your kernel
 
 **Objects**
 
-* **required** ```name``` (_String_) (_you can use HTML elements_): Name of your kernel.
-* **required** ```short_description``` (_String_) (_you can use HTML elements_): A short description of your kernel, I would recommend a maximum usage of 32 characters (HTML elements do not count).
-* **required** ```long_description``` (_String_) (_you can use HTML elements_): A long description of your kernel.
+* **required** ```name``` (_String_) (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements)_): Name of your kernel.
+* **required** ```short_description``` (_String_) (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements)_): A short description of your kernel, I would recommend a maximum usage of 32 characters ([HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements) do not count).
+* **required** ```long_description``` (_String_) (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements)_): A long description of your kernel.
 * **required** ```logo``` (_String_): A picture which represents your kernel. The app will scale it down automatically if it's too big (width or height above 1920).
 * ```xda``` (_String_): A link to XDA kernel thread or your XDA profile.
 * ```github``` (_String_): A link to kernel sources or your Github profile.
@@ -123,7 +123,7 @@ This is an _Array_ which contains a list of features your kernel has. This is no
 That list would look like this.
 <br><br><img alt="features" width="365" height="300" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/features.png" />
 
-I hope ```"Build with Google Toolchain 4.7"``` is clear (_you can use HTML elements here too_).
+I hope ```"Build with Google Toolchain 4.7"``` is clear (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements) here too_).
 If you want to use the second Object then let me explain it.
 
 ```javascript
@@ -142,7 +142,7 @@ If you want to use the second Object then let me explain it.
 **Objects*
 
 * **required** ```name``` (_String_): The name of the category.
-* **required** ```items``` (_Array_): A list of features which belong to the category (_you can use HTML elements in the Strings_).
+* **required** ```items``` (_Array_): A list of features which belong to the category (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements) in the Strings_).
 
 The order of _Strings_ and _Objects_ doesn't matter. You can do whatever you want.
 
@@ -226,12 +226,12 @@ As you can see this _Array_ contains various _Objects_. The example above will l
 
 **Objects**
 
-* **required** ```name``` (_String_) (_you can use HTML elements_): Name of the download.
-* ```description``` (_String_) (_you can use HTML elements_): A description of the download.
+* **required** ```name``` (_String_) (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements)_): Name of the download.
+* ```description``` (_String_) (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements)_): A description of the download.
 * **required** ```url``` (_String_): Download link (MUST BE A DIRECT DOWNLOAD). The file should be a zip, if ```install_method``` is not declared.
 * **required** ```md5sum``` (_String_): MD5 of the download. Just to make sure that the downloaded file afterwards is not corrupted.
 * ```install_method``` (_String_): Here you can decide what should happen with the downloaded file. It's basically a shell command which will get executed (MUST BE A ONE LINER). As you can see in the example, you can use "$FILE" to refer to the file location. If you don't declare ```install_method``` then the app will automatically reboot into recovery and flash your file as a ZIP. **Note**: After executing ```install_method``` it will reboot the phone.
-* ```changelog``` (_Array_) (_you can use HTML elements_): A list of changes of this download.
+* ```changelog``` (_Array_) (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements)_): A list of changes of this download.
 
 ### HTML elements
 
