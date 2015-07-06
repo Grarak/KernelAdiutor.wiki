@@ -232,3 +232,15 @@ As you can see this _Array_ contains various _Objects_. The example above will l
 * **required** ```md5sum``` (_String_): MD5 of the download. Just to make sure that the downloaded file afterwards is not corrupted.
 * ```install_method``` (_String_): Here you can decide what should happen with the downloaded file. It's basically a shell command which will get executed (MUST BE A ONE LINER). As you can see in the example, you can use "$FILE" to refer to the file location. If you don't declare ```install_method``` then the app will automatically reboot into recovery and flash your file as a ZIP. **Note**: After executing ```install_method``` it will reboot the phone.
 * ```changelog``` (_Array_) (_you can use HTML elements_): A list of changes of this download.
+
+### HTML elements
+
+With HTMl elements you can decide how your text will look like ([more informations](http://www.grokkingandroid.com/android-quick-tip-formatting-text-with-html-fromhtml/)).
+
+Italic: ```<i></i>```<br>
+Bold: ```<b></b>```<br>
+Underlined: ```<u></u>```<br>
+Colored text: ```<font color="#FF0000">Red text</font>```<br>
+Clickable weblink: ```<a href="https://www.google.com/">Google</a>```
+
+[More possibilities](http://www.grokkingandroid.com/android-quick-tip-formatting-text-with-html-fromhtml/)
