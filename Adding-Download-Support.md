@@ -239,6 +239,8 @@ You wrote the database for your kernel successfully and [jsoneditoronline](https
 
 But you want to test your database first? No problem! Just create "downloads.json" in ```/data/data/com.grarak.kerneladiutor/files/downloads.json``` and the app will read your created file instead of [the builtin downloads file](https://github.com/Grarak/KernelAdiutor/blob/master/app/src/main/assets/downloads.json).
 
+**Note**: if "downloads.json" is malformed then the app will not show the download tab!
+
 ### HTML elements
 
 With HTML elements you can decide how your text will look like ([more informations](http://www.grokkingandroid.com/android-quick-tip-formatting-text-with-html-fromhtml/)).
