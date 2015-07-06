@@ -121,7 +121,7 @@ This is an _Array_ which contains a list of features your kernel has. This is no
 ```
 
 That list would look like this.
-<br><img alt="features" width="365" height="300" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/features.png" />
+<br><br><img alt="features" width="365" height="300" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/features.png" />
 
 I hope ```"Build with Google Toolchain 4.7"``` is clear (_you can use HTML elements here too_).
 If you want to use the second Object then let me explain it.
