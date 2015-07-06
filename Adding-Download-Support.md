@@ -3,7 +3,7 @@
 The database of the downloads are writing in JSON format. So if you don't have any experience with this kind of format, I would recommend you to use an editor like [jsoneditoronline](https://www.jsoneditoronline.org/).
 
 You have to make sure if your device has already download support by Kernel Adiutor. You can easily check this by opening the app and look for the Downloads Tab.
-<br><br>.<img alt="PayPal" width="282" height="500" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/download_tabs.png" />
+<br><br><img alt="PayPal" width="282" height="500" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/download_tabs.png" />
 
 If it's there then continue with [2. Support for kernel](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#2-support-for-kernel)
 
@@ -95,9 +95,115 @@ You have to create a JSON file which contains all informations about your kernel
 * ```github``` (_String_): A link to kernel sources or your Github profile.
 * ```google_plus``` (_String_): A link to kernel G+ Community or your G+ profile.
 * ```paypal``` (_String_): Donation link
-* ```features``` (_Array_): _See (here)[]_
-* ```downloads``` (_Array_): _See (here)[]_
+* ```features``` (_Array_): _See (here)[https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#features]_
+* **required** ```downloads``` (_Array_): _See (here)[https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#downloads]_
 
 ### Features
 
+This is an _Array_ which contains a list of features your kernel has. This is not required, so if you don't want to add this, leave it.
+
+**Example**
+
+```javascript
+"features": [
+  "Build with Google Toolchain 4.7",
+  {
+    "name": "CPU Governors",
+    "items": [
+      "interactive",
+      "ondemand (default)",
+      "userspace",
+      "powersave",
+      "performance"
+    ]
+  }
+]
+```
+
+That list would look like this.
+<br><img alt="PayPal" width="365" height="300" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/features.png" />
+
+I hope ```"Build with Google Toolchain 4.7"``` is clear (_you can use HTML elements here too_).
+If you want to use the second Object then let me explain it.
+
+```javascript
+{
+  "name": "CPU Governors",
+  "items": [
+    "interactive",
+    "ondemand (default)",
+    "userspace",
+    "powersave",
+    "performance"
+  ]
+}
+```
+
+**Objects*
+
+* **required** ```name``` (_String_): The name of the category.
+* **required** ```items``` (_Array_): A list of features which belong to the category.
+
+The order of _Strings_ and _Objects_ doesn't matter. You can do whatever you want.
+
+**For instance**
+
+```javascript
+"features": [
+  "..",
+  {
+    "name": "..",
+    "items": [
+      ".."
+    ]
+  },
+  "..",
+  "..",
+  "..",
+  {
+    "name": "..",
+    "items": [
+      ".."
+    ]
+  },
+  {
+    "name": "..",
+    "items": [
+      ".."
+    ]
+  }
+]
+```
+
 ### Downloads
+
+This is an _Array_ which contains all downloads of your kernel. It's required apparently, otherwise this whole thing wouldn't make sense.
+
+**Example*
+
+```javascript
+"downloads": [
+  {
+    "name": "0.3.1",
+    "description": "<b>Only for <i>4.4</i> and <i>CM based ROMs</i></b>",
+    "url": "https://github.com/Grarak/grarak.github.io/raw/master/a5/0.3.1.img",
+    "md5sum": "02621769da1d5cc020c8ab503b20d797",
+    "install_method": "dd if=$FILE of=/dev/block/platform/msm_sdcc.1/by-name/boot",
+    "changelog": [
+      "switch to CAF kernel"
+    ]
+  },
+  {
+    "name": "0.3",
+    "description": "<b>Only for <i>4.4</i> and <i>Sense based ROMs</i></b>",
+    "url": "https://github.com/Grarak/grarak.github.io/raw/master/a5/grakernel/gk_0.3.zip",
+    "md5sum": "b6a2a025bd2251a399b831ff2244a7f3",
+    "changelog": [
+      "add support for a5ul",
+      "disable zram by default"
+    ]
+  }
+]
+```
+
+WIP....MORE COMING
