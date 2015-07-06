@@ -95,8 +95,8 @@ You have to create a JSON file which contains all informations about your kernel
 * ```github``` (_String_): A link to kernel sources or your Github profile.
 * ```google_plus``` (_String_): A link to kernel G+ Community or your G+ profile.
 * ```paypal``` (_String_): Donation link
-* ```features``` (_Array_): _See (here)[https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#features]_
-* **required** ```downloads``` (_Array_): _See (here)[https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#downloads]_
+* ```features``` (_Array_): _See [here](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#features)_
+* **required** ```downloads``` (_Array_): _See [here](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#downloads)_
 
 ### Features
 
