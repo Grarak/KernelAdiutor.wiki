@@ -233,9 +233,15 @@ As you can see this _Array_ contains various _Objects_. The example above will l
 * ```install_method``` (_String_): Here you can decide what should happen with the downloaded file. It's basically a shell command which will get executed (MUST BE A ONE LINER). As you can see in the example, you can use "$FILE" to refer to the file location. If you don't declare ```install_method``` then the app will automatically reboot into recovery and flash your file as a ZIP. **Note**: After executing ```install_method``` it will reboot the phone.
 * ```changelog``` (_Array_) (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements)_): A list of changes of this download.
 
+## 4. Submit
+
+You wrote the database for your kernel successfully and [jsoneditoronline](https://www.jsoneditoronline.org/) did not find any errors? Then congratulations! Now just send me a pull request and I will merge it as soon as possible.
+
+But you want to test your database first? No problem! Just create "downloads.json" in ```/data/data/com.grarak.kerneladiutor/files/downloads.json``` and the app will read your created file instead of [the builtin downloads file](https://github.com/Grarak/KernelAdiutor/blob/master/app/src/main/assets/downloads.json).
+
 ### HTML elements
 
-With HTMl elements you can decide how your text will look like ([more informations](http://www.grokkingandroid.com/android-quick-tip-formatting-text-with-html-fromhtml/)).
+With HTML elements you can decide how your text will look like ([more informations](http://www.grokkingandroid.com/android-quick-tip-formatting-text-with-html-fromhtml/)).
 
 Italic: ```<i></i>```<br>
 Bold: ```<b></b>```<br>
