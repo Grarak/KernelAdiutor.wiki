@@ -3,7 +3,7 @@
 The database of the downloads are writing in JSON format. So if you don't have any experience with this kind of format, I would recommend you to use an editor like [jsoneditoronline](https://www.jsoneditoronline.org/).
 
 You have to make sure if your device has already download support by Kernel Adiutor. You can easily check this by opening the app and look for the Downloads Tab.
-<br><br><img alt="PayPal" width="282" height="500" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/download_tabs.png" />
+<br><br><img alt="download_tab" width="282" height="500" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/download_tabs.png" />
 
 If it's there then continue with [2. Support for kernel](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#2-support-for-kernel)
 
@@ -121,7 +121,7 @@ This is an _Array_ which contains a list of features your kernel has. This is no
 ```
 
 That list would look like this.
-<br><img alt="PayPal" width="365" height="300" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/features.png" />
+<br><img alt="features" width="365" height="300" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/features.png" />
 
 I hope ```"Build with Google Toolchain 4.7"``` is clear (_you can use HTML elements here too_).
 If you want to use the second Object then let me explain it.
@@ -206,7 +206,8 @@ This is an _Array_ which contains all downloads of your kernel. It's required ap
 ]
 ```
 
-As you can see this _Array_ contains various _Objects_.
+As you can see this _Array_ contains various _Objects_. The example above will look like this
+<br><br><img alt="downloads" width="412" height="500" src="https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/downloads.png" />
 
 **Example**
 
