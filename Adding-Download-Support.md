@@ -35,9 +35,9 @@ and add support for your device.
 
 **Objects**
 
-* **required** ```vendor``` (_Array_): List of vendor names (_ro.product.manufacturer_ in build.prop)
-* **required** ```device``` (_Array_): List of device names (_ro.build.product_ and _ro.product.device_ in build.prop)
-* **required** ```link``` (_String_): A link to the device database, you have to create a new file here in [download folder](https://github.com/Grarak/KernelAdiutor/tree/master/download). (e.g. nexus5.json)
+* **required** ```vendor``` (_Array_): List of vendor names (_ro.product.manufacturer_ in build.prop).
+* **required** ```device``` (_Array_): List of device names (_ro.build.product_ and _ro.product.device_ in build.prop).
+* **required** ```link``` (_String_): A link to the device database, you have to create a new file here in [download folder](https://github.com/Grarak/KernelAdiutor/tree/master/download) (e.g. nexus5.json).
 
 ## 2. Support for kernel
 
@@ -45,6 +45,7 @@ Open the [download folder](https://github.com/Grarak/KernelAdiutor/tree/master/d
 
 If you found the file belonging to your device, then it will look like this.
 
+**Example**
 ```javascript
 [
   "https://raw.githubusercontent.com/Grarak/grarak.github.io/master/grakernel/desire816.json",
@@ -55,3 +56,48 @@ If you found the file belonging to your device, then it will look like this.
 
 This is a collection of JSON files which contain kernel informations. When adding your kernel, your JSON link must be a blank site without any HTML elements. If you can't host a website, then simply use Github like me, but if you are going to use Github then you have to use the "raw" view of the file.
 ![raw view](https://raw.githubusercontent.com/Grarak/grarak.github.io/master/download_pics/raw.png)
+
+Just copy the link of the raw view and insert it in the device JSON file.
+
+## 3. Creating database of kernel
+
+You have to create a JSON file which contains all informations about your kernel. The content of this file should be online on the link you given in [2. Support for kernel](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#2-support-for-kernel).
+
+**Example**
+```javascript
+{
+  "name": "<b><font color=\"#FFFFFF\">GraKernel</font></b>",
+  "short_description": "A kernel by <b>Grarak</b>",
+  "long_description": "Welcome to <b>GraKernel</b>! I'm horrible at naming things, so I just take the first 3 letters of my name and combine it with kernel. In this Application you can find all advanced kernel features!<br><br>I'm a hobby Android Developer since 3 years.<br><a href=\"http://www.github.com/Grarak\">My Github Profile</a>",
+  "logo": "https://avatars1.githubusercontent.com/u/2061518",
+  "xda": "http://forum.xda-developers.com/desire-816/orig-development/kernel-grakernel-t2857866",
+  "github": "https://github.com/Grarak/grakernel-msm8226",
+  "google_plus": "https://plus.google.com/u/0/101665005278935743165",
+  "paypal": "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DXV926WDYKP5Q",
+  "features": [
+     "..",
+     ".."
+  ],
+  "downloads": [
+     "..",
+     ".."
+  ]
+}
+```
+
+**Objects**
+
+* **required** ```name``` (_String_) (_you can use HTML elements_): Name of your kernel.
+* **required** ```short_description``` (_String_) (_you can use HTML elements_): A short description of your kernel, I would recommend a maximum usage of 32 characters (HTML elements do not count).
+* **required** ```long_description``` (_String_) (_you can use HTML elements_): A long description of your kernel.
+* **required** ```logo``` (_String_): A picture which represents your kernel. The app will scale it down automatically if it's too big (width or height above 1920).
+* ```xda``` (_String_): A link to XDA kernel thread or your XDA profile.
+* ```github``` (_String_): A link to kernel sources or your Github profile.
+* ```google_plus``` (_String_): A link to kernel G+ Community or your G+ profile.
+* ```paypal``` (_String_): Donation link
+* ```features``` (_Array_): _See (here)[]_
+* ```downloads``` (_Array_): _See (here)[]_
+
+### Features
+
+### Downloads
