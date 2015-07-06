@@ -142,7 +142,7 @@ If you want to use the second Object then let me explain it.
 **Objects*
 
 * **required** ```name``` (_String_): The name of the category.
-* **required** ```items``` (_Array_): A list of features which belong to the category.
+* **required** ```items``` (_Array_): A list of features which belong to the category (_you can use HTML elements in the Strings_).
 
 The order of _Strings_ and _Objects_ doesn't matter. You can do whatever you want.
 
@@ -179,7 +179,7 @@ The order of _Strings_ and _Objects_ doesn't matter. You can do whatever you wan
 
 This is an _Array_ which contains all downloads of your kernel. It's required apparently, otherwise this whole thing wouldn't make sense.
 
-**Example*
+**Example**
 
 ```javascript
 "downloads": [
@@ -206,4 +206,28 @@ This is an _Array_ which contains all downloads of your kernel. It's required ap
 ]
 ```
 
-WIP....MORE COMING
+As you can see this _Array_ contains various _Objects_.
+
+**Example**
+
+```javascript
+{
+  "name": "0.3.1",
+  "description": "<b>Only for <i>4.4</i> and <i>CM based ROMs</i></b>",
+  "url": "https://github.com/Grarak/grarak.github.io/raw/master/a5/0.3.1.img",
+  "md5sum": "02621769da1d5cc020c8ab503b20d797",
+  "install_method": "dd if=$FILE of=/dev/block/platform/msm_sdcc.1/by-name/boot",
+  "changelog": [
+    "switch to CAF kernel"
+  ]
+}
+```
+
+**Objects**
+
+* **required** ```name``` (_String_) (_you can use HTML elements_): Name of the download.
+* ```description``` (_String_) (_you can use HTML elements_): A description of the download.
+* **required** ```url``` (_String_): Download link (MUST BE A DIRECT DOWNLOAD). The file should be a zip, if ```install_method``` is not declared.
+* **required** ```md5sum``` (_String_): MD5 of the download. Just to make sure that the downloaded file afterwards is not corrupted.
+* ```install_method``` (_String_): Here you can decide what should happen with the downloaded file. It's basically a shell command which will get executed (MUST BE A ONE LINER). As you can see in the example, you can use "$FILE" to refer to the file location. If you don't declare ```install_method``` then the app will automatically reboot into recovery and flash your file as a ZIP. **Note**: After executing ```install_method``` it will reboot the phone.
+* ```changelog``` (_Array_) (_you can use HTML elements_): A list of changes of this download.
