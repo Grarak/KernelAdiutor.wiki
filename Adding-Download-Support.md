@@ -88,7 +88,7 @@ You have to create a JSON file which contains all informations about your kernel
 **Objects**
 
 * **required** ```name``` (_String_) (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements)_): Name of your kernel.
-* **required** ```short_description``` (_String_) (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements)_): A short description of your kernel, I would recommend a maximum usage of 32 characters ([HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements) do not count).
+* **required** ```short_description``` (_String_) (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements)_): A short description of your kernel, I would recommend a maximum usage of 32 characters (_[HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements) do not count_).
 * **required** ```long_description``` (_String_) (_you can use [HTML elements](https://github.com/Grarak/KernelAdiutor/wiki/Adding-Download-Support#html-elements)_): A long description of your kernel.
 * **required** ```logo``` (_String_): A picture which represents your kernel. The app will scale it down automatically if it's too big (width or height above 1920).
 * ```xda``` (_String_): A link to XDA kernel thread or your XDA profile.
