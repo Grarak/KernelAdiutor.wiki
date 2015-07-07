@@ -250,6 +250,6 @@ Bold: ```<b></b>```<br>
 Underlined: ```<u></u>```<br>
 Colored text: ```<font color="#FF0000">Red text</font>```<br>
 Clickable weblink: ```<a href="https://www.google.com/">Google</a>```
-New Linke: ```<br>```
+New Line: ```<br>```
 
 [More possibilities](http://www.grokkingandroid.com/android-quick-tip-formatting-text-with-html-fromhtml/)
