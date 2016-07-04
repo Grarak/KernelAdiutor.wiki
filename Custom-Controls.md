@@ -35,3 +35,6 @@ Make sure you choose Create->Switch. Then type in following:
     #/system/bin/sh
 
     setenforce $1
+
+You can also use the import feature
+https://github.com/Grarak/KernelAdiutor/blob/staging/controls/selinux.json
