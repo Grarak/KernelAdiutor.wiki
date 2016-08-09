@@ -37,4 +37,4 @@ Make sure you choose Create->Switch. Then type in following:
     setenforce $1
 
 You can also use the import feature
-https://github.com/Grarak/KernelAdiutor/blob/staging/controls/selinux.json
+https://github.com/Grarak/KernelAdiutor/blob/master/controls/selinux.json
